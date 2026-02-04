@@ -1,0 +1,6 @@
+*.env
+*.json
+testing.py
+test.py
+*.log
+
